@@ -1,0 +1,8 @@
+build/
+tests/
+
+# editors
+.vscode/
+.idea/
+*.swp
+*.swo
